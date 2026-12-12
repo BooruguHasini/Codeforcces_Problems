@@ -6,15 +6,17 @@
 
 | Total Problems | Topics |
 |---|---|
-| 2 | 3 |
+| 3 | 5 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
 - [Uncategorized](#uncategorized) (1)
-- [implementation](#implementation) (1)
-- [strings](#strings) (1)
+- [greedy](#greedy) (1)
+- [implementation](#implementation) (2)
+- [sortings](#sortings) (1)
+- [strings](#strings) (2)
 
 ---
 
@@ -24,16 +26,30 @@
 |---|---------|------------|----------|
 | 2295A | [Keys and Lockers](https://codeforces.com/contest/2295/problem/A) | Unrated | [C++17 (GCC 7-32)](https://github.com/BooruguHasini/Codeforcces_Problems/blob/HEAD/2295/A%20-%20Keys%20and%20Lockers/solution.cpp) |
 
+### greedy
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 339A | [Helpful Maths](https://codeforces.com/contest/339/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/BooruguHasini/Codeforcces_Problems/blob/HEAD/339/A%20-%20Helpful%20Maths/solution.cpp) |
+
 ### implementation
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 339A | [Helpful Maths](https://codeforces.com/contest/339/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/BooruguHasini/Codeforcces_Problems/blob/HEAD/339/A%20-%20Helpful%20Maths/solution.cpp) |
 | 520A | [Pangram](https://codeforces.com/contest/520/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/BooruguHasini/Codeforcces_Problems/blob/HEAD/520/A%20-%20Pangram/solution.cpp) |
+
+### sortings
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 339A | [Helpful Maths](https://codeforces.com/contest/339/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/BooruguHasini/Codeforcces_Problems/blob/HEAD/339/A%20-%20Helpful%20Maths/solution.cpp) |
 
 ### strings
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 339A | [Helpful Maths](https://codeforces.com/contest/339/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/BooruguHasini/Codeforcces_Problems/blob/HEAD/339/A%20-%20Helpful%20Maths/solution.cpp) |
 | 520A | [Pangram](https://codeforces.com/contest/520/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/BooruguHasini/Codeforcces_Problems/blob/HEAD/520/A%20-%20Pangram/solution.cpp) |
 
 ---
